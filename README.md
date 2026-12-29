@@ -11,17 +11,17 @@ Backed by 7+ years of prior experience in complex systems diagnostics, networkin
 
 ## Production Systems
 
-### Public Repositories
-- **[mdc-desktop](https://github.com/aletorres73/mdc-desktop)** — Commercial desktop client for multi-factory sales reps (Tauri 2, React 19, TypeScript, TanStack Query, Firebase, GitHub Actions releases, Vitest).
-- **[MdcApp](https://github.com/aletorres73/MdcApp)** — Companion Kotlin Multiplatform / Compose Multiplatform app (Android & Desktop) with real-time invoice sync, commission tracking, and AI-powered invoice scanning (Gemini / Vertex AI).
-- **[FeliAppPos](https://github.com/aletorres73/FeliAppPos)** — Offline-first retail Point of Sale, inventory, treasury & financial analytics web app with customer ledgers and recipe costing (React 19, TypeScript, Vite, TanStack Query, Recharts, Firebase + Cloud Functions, 153 passing unit tests).
+- **MDC (Sales Rep Management — Mobile & Desktop):** [mdc-desktop](https://github.com/aletorres73/mdc-desktop) (Tauri 2, React 19, TypeScript, TanStack Query, Firebase, GitHub Actions releases, Vitest) & [MdcApp](https://github.com/aletorres73/MdcApp) (Kotlin Multiplatform / Compose Multiplatform, Koin, Ktor, Gemini / Vertex AI invoice scanning).
+- **FeliApp (Retail POS & Management Suite):** [FeliAppPos](https://github.com/aletorres73/FeliAppPos) (offline-first React 19, TypeScript, Vite, TanStack Query, Recharts, treasury & financial analytics, customer ledgers, recipe costing, 153 passing unit tests) & [FeliApp](https://github.com/aletorres73/FeliApp) (companion Android app in Kotlin & Firebase).
+- **DocuMed (Subscription SaaS):** [DocuMed](https://github.com/aletorres73/DocuMed) — Android app (Kotlin, Jetpack Compose, Hilt, Firebase) with cloud photo records, WhatsApp reminders, and MercadoPago subscription billing.
+- **Wholesale Stock & Order Suite:** [ManagementTrackServer](https://github.com/aletorres73/ManagementTrackServer) (Kotlin Multiplatform / Compose Multiplatform desktop console with Apache POI bulk Excel imports & Material 3) & [AtypicalTracker](https://github.com/aletorres73/AtypicalTracker) (Android app for live size-run inventory & PDF catalogs).
+- **NanApp (Pilates Studio Management):** [NanApp](https://github.com/aletorres73/NanApp) — Daily-use Android app (Kotlin, Jetpack Compose, Firebase, WorkManager) for fixed-capacity bed scheduling, automatic make-up credits, tuition control, and WhatsApp cards.
+
+*(Serverless Firebase Cloud Functions backends remain private.)*
+
+### Utilities & Microservices
 - **[Pdf-Generator-Api](https://github.com/aletorres73/Pdf-Generator-Api)** — Python + FastAPI HTTP service for generating PDF documents from item lists.
 - **[DataBase-RW](https://github.com/aletorres73/DataBase-RW)** — Python utility for reading and writing local data files to Cloud Firestore.
-
-### Private Production Systems
-- **DocuMed** — Subscription SaaS Android app (Kotlin, Jetpack Compose, Hilt) with serverless Firebase Cloud Functions (Node.js/TypeScript), MercadoPago SDK billing, cloud photo records, and WhatsApp reminders.
-- **Wholesale Stock & Order Suite** — Custom Android + Kotlin Multiplatform / Compose Multiplatform desktop suite with bulk Excel imports (Apache POI), real-time size-run inventory, and automated PDF catalogs.
-- **NanApp** — Daily-use Pilates studio management Android app (Kotlin, Firebase) with fixed-capacity scheduling, automatic make-up class credits, tuition tracking, and scheduled notifications.
 
 ---
 
