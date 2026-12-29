@@ -12,9 +12,9 @@ Backed by 7+ years of prior experience in complex systems diagnostics, networkin
 ## Production Systems
 
 ### Public Repositories
-- **[mdc-desktop](https://github.com/aletorres73/mdc-desktop)** — Commercial desktop client for multi-factory sales reps (Tauri 2, React, TypeScript, TanStack Query, Firebase, GitHub Actions, 37 unit tests).
+- **[mdc-desktop](https://github.com/aletorres73/mdc-desktop)** — Commercial desktop client for multi-factory sales reps (Tauri 2, React 19, TypeScript, TanStack Query, Firebase, GitHub Actions releases, Vitest).
 - **[MdcApp](https://github.com/aletorres73/MdcApp)** — Companion Kotlin Multiplatform / Compose Multiplatform app (Android & Desktop) with real-time invoice sync, commission tracking, and AI-powered invoice scanning (Gemini / Vertex AI).
-- **[FeliAppPos](https://github.com/aletorres73/FeliAppPos)** — Offline-first retail Point of Sale & inventory web app (React, TypeScript, Vite, TanStack Query, Firebase + Cloud Functions), synced in real time with an Android client.
+- **[FeliAppPos](https://github.com/aletorres73/FeliAppPos)** — Offline-first retail Point of Sale, inventory, treasury & financial analytics web app with customer ledgers and recipe costing (React 19, TypeScript, Vite, TanStack Query, Recharts, Firebase + Cloud Functions, 153 passing unit tests).
 - **[Pdf-Generator-Api](https://github.com/aletorres73/Pdf-Generator-Api)** — Python + FastAPI HTTP service for generating PDF documents from item lists.
 - **[DataBase-RW](https://github.com/aletorres73/DataBase-RW)** — Python utility for reading and writing local data files to Cloud Firestore.
 
